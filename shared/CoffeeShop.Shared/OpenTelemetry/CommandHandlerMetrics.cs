@@ -15,7 +15,7 @@ public class CommandHandlerMetrics : IDisposable
 		TimeProvider timeProvider
 	)
 	{
-		this._timeProvider = timeProvider;
+		_timeProvider = timeProvider;
 		_meter = meterFactory.Create(ActivitySourceProvider.DefaultSourceName);
 
 		_totalCommandsNumber = _meter.CreateCounter<long>(
